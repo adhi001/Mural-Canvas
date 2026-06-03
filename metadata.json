@@ -1,0 +1,6 @@
+{
+  "name": "MuralCanvas",
+  "description": "High-res wide mural wallpapers with smooth launcher parallax panning & AI motif style infusion",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
